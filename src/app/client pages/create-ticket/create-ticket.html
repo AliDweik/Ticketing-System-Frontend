@@ -1,0 +1,47 @@
+<form [formGroup]="ticketForm" (ngSubmit)="createTicket()" class="ticket-form">
+  <div class="form-group">
+    <label for="title">Title</label>
+    <input 
+      type="text" 
+      id="title" 
+      formControlName="title" 
+      class="form-control"
+      placeholder="Enter ticket title">
+    <div *ngIf="ticketForm.get('title')?.touched && ticketForm.get('title')?.errors?.['required']" 
+         class="error-message">
+      Title is required
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="problemDescription">Problem Description</label>
+    <textarea 
+      id="problemDescription" 
+      formControlName="problemDescription" 
+      class="form-control"
+      rows="4"
+      placeholder="Describe the problem"></textarea>
+    <div *ngIf="ticketForm.get('problemDescription')?.touched && ticketForm.get('problemDescription')?.errors?.['required']" 
+         class="error-message">
+      Problem description is required
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="productId">Product ID</label>
+    <input 
+      type="text" 
+      id="productId" 
+      formControlName="productId" 
+      class="form-control"
+      placeholder="Enter product ID">
+    <div *ngIf="ticketForm.get('productId')?.touched && ticketForm.get('productId')?.errors?.['required']" 
+         class="error-message">
+      Product ID is required
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn-primary" [disabled]="ticketForm.invalid">
+    Create Ticket
+  </button>
+</form>

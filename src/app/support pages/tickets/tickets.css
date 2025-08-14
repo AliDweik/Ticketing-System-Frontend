@@ -1,0 +1,43 @@
+th, td { 
+  white-space: nowrap; 
+}
+div.dt-container {
+        width: 100%;
+        margin: 0 auto;
+    }
+table.table.dataTable th{
+  background:#ffffff;
+}
+
+
+
+
+table.dataTable thead>tr>th.dt-orderable-asc:hover, table.dataTable thead>tr>th.dt-orderable-desc:hover{
+  outline: none;
+  outline-offset: 0;  
+  background: #ffffff;
+}
+
+
+table.dataTable thead>tr>th.dt-orderable-asc span.dt-column-order, 
+table.dataTable thead>tr>th.dt-orderable-desc span.dt-column-order, 
+table.dataTable thead>tr>th.dt-ordering-asc span.dt-column-order{
+    position: absolute;
+    right: 4px;
+    top: 4px;
+    bottom: 0;
+    width: 12px;
+    font-size: 16px;
+}
+
+table.dataTable thead>tr>th.dt-orderable-desc span.dt-column-order:before{
+  content: "\f106";
+}
+table.dataTable thead>tr>th.dt-orderable-desc span.dt-column-order:after{
+  content: "\f107";
+}
+
+
+.select-info{
+  margin-left:1em;
+}

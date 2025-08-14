@@ -1,0 +1,3 @@
+export const enviroments = {
+    API_URL : 'https://localhost:7271/'
+}
